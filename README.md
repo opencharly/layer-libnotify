@@ -37,7 +37,7 @@ The `plan:` `check:` steps assert the binary path, its owning package, and its
 
 - `charly.yml` — the `libnotify:` candy entity (the `require:`, the `check:`
   assertions, and the embedded `libnotify-skill:` skill entity).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
